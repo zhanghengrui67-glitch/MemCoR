@@ -20,7 +20,7 @@ Camouflaged objects often share local textures with their surroundings, and thei
 
 | Method | Benchmarks | Download |
 | --- | --- | --- |
-| MemCoR | CAMO, CHAMELEON, COD10K, and NC4K | Link pending |
+| MemCoR | CAMO, CHAMELEON, COD10K, and NC4K |[ Link pending ](https://drive.google.com/drive/folders/11hRoi6YXlrYNG-RxvOLnRBYDHUYJl4Ox?usp=drive_link)|
 
 ## Release
 
